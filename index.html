@@ -466,7 +466,405 @@ const UNITS = [
     include:["an opening (Dear … / Hi …)","why you are writing","a question or a request (Could you …? / Are you free …?)","a closing (Yours sincerely, / All the best, …)","your name"],
     min:50, max:70, checks:["count","opening","closing","question"]
   }
+},
+{
+  id:"u4", n:4, title:"Places and things", color:"#C0611B", pages:"Coursebook pages 36–45",
+  topics:"Places in a town · Furniture & prepositions · Opposite adjectives · Directions · Instructions",
+  vocab:[
+    {type:"flash", id:"u4v0", title:"Word bank", ru:"Нажмите на слово, чтобы увидеть перевод.",
+     words:[["chemist","аптека"],["library","библиотека"],["hairdresser's","парикмахерская"],["railway station","железнодорожный вокзал"],["campsite","кемпинг"],["swimming pool","бассейн"],["armchair","кресло"],["shelf","полка"],["cupboard","шкаф"],["fridge","холодильник"],["cooker","плита"],["sink","раковина"],["next to","рядом с"],["opposite","напротив"],["between","между"],["behind","за, позади"],["go straight on","идти прямо"],["turn left","повернуть налево"]]},
+    {type:"choice", id:"u4v1", title:"Where can you do it?", ru:"Где это можно сделать?",
+     items:[
+      {q:"You can buy medicine at the ___ .", o:["chemist","library","theatre"]},
+      {q:"You can get books to read at home from the ___ .", o:["library","museum","chemist"]},
+      {q:"You can see a play at the ___ .", o:["theatre","hospital","chemist"]},
+      {q:"You can get a haircut at the ___ .", o:["hairdresser's","chemist","library"]},
+      {q:"You can catch a train at the ___ .", o:["railway station","campsite","swimming pool"]},
+      {q:"You can sleep in a tent at a ___ .", o:["campsite","hotel","museum"]},
+      {q:"You can see old and interesting things at the ___ .", o:["museum","hairdresser's","railway station"]},
+      {q:"You can swim at the ___ .", o:["swimming pool","theatre","library"]}
+     ]},
+    {type:"match", id:"u4v2", title:"Opposites", ru:"Соедините слова с противоположным значением.",
+     rounds:[
+      [["difficult","easy"],["big","small"],["new","old"],["good","bad"],["clean","dirty"],["long","short"]],
+      [["heavy","light"],["quiet","noisy"],["ugly","beautiful"],["old-fashioned","modern"],["cheap","expensive"],["messy","tidy"]]
+     ]},
+    {type:"choice", id:"u4v3", title:"Where is it?", ru:"Где это? Выберите предлог места.",
+     items:[
+      {q:"A is on the left, B is on the right, and C is in the middle. C is ___ A and B.", o:["between","behind","under"]},
+      {q:"The bank is on one side of the street. The café is on the other side, face to face. The café is ___ the bank.", o:["opposite","on","under"]},
+      {q:"The cat is on the floor. The table is over it. The cat is ___ the table.", o:["under","above","next to"]},
+      {q:"The car is at the back of the house. You can't see it from the street. It's ___ the house.", o:["behind","in front of","on"]},
+      {q:"I'm standing at the door of the shop. I'm ___ the shop.", o:["in front of","under","between"]},
+      {q:"The picture is on the wall, higher than the sofa. It's ___ the sofa.", o:["above","under","between"]},
+      {q:"The books are ___ the shelf.", o:["on","under","between"]},
+      {q:"The bus stop is very near the school – only two metres away. It's ___ the school.", o:["next to","under","above"]}
+     ]},
+    {type:"choice", id:"u4v4", title:"Directions", ru:"Как пройти? Выберите правильное слово.",
+     items:[
+      {q:"⬆️  Go ___ on for five minutes.", o:["straight","right","past"]},
+      {q:"↰  Turn ___ into Park Road.", o:["left","right","straight"]},
+      {q:"Take the ___ right. (not the first one)", o:["second","two","end"]},
+      {q:"Go ___ the bank. (Don't stop – continue after it.)", o:["past","opposite","between"]},
+      {q:"The museum is at the end ___ this road.", o:["of","on","to"]},
+      {q:"Excuse me, how do I ___ to the station?", o:["get","make","take"]}
+     ]}
+  ],
+  reading:{
+    title:"The village with no roads",
+    paras:[
+      "Giethoorn is a small village in the north of the Netherlands. It is very beautiful and very quiet, because in the old part of the village there aren't any roads or cars. There are {canals|каналы}! People go everywhere by boat, or they walk or cycle along small {paths|тропинки} next to the water.",
+      "The houses are old, but they aren't dark or ugly. They have green gardens, and there are lots of little {wooden|деревянные} {bridges|мосты} between them. Some bridges are so low that you need to {bend down|наклониться} when you go under them!",
+      "Life in Giethoorn is different. People carry their shopping home by boat, and the postman sometimes delivers letters by boat, too. In winter, when it is very cold, the water sometimes turns to ice. Then people {skate|катаются на коньках} on the canals!",
+      "Giethoorn is very {popular|популярный} with tourists. In summer, there are thousands of them, and the canals are full of boats. Some people who live there say it is too noisy. But in the evening, when the tourists go home, it is quiet again."
+    ],
+    ex:[
+      {type:"choice", id:"u4r1", title:"True or false?", ru:"Верно или неверно?", tf:true,
+       items:[
+        {q:"Giethoorn is a big city.", o:["False","True"]},
+        {q:"There aren't any cars in the old part of the village.", o:["True","False"]},
+        {q:"The houses are new and modern.", o:["False","True"]},
+        {q:"Some bridges are very low.", o:["True","False"]},
+        {q:"In winter you can sometimes skate on the canals.", o:["True","False"]},
+        {q:"The village is always quiet.", o:["False","True"]}
+       ]},
+      {type:"choice", id:"u4r2", title:"What do these words mean?", ru:"К чему относятся эти слова?",
+       items:[
+        {q:"Paragraph 1: '… or <b>they</b> walk or cycle'. They = …", o:["people","canals","cars"]},
+        {q:"Paragraph 2: '… bridges between <b>them</b>'. Them = …", o:["the houses","the bridges","the boats"]},
+        {q:"Paragraph 2: '… when you go under <b>them</b>'. Them = …", o:["the bridges","the gardens","the houses"]},
+        {q:"Paragraph 4: '… there are thousands of <b>them</b>'. Them = …", o:["tourists","boats","canals"]}
+       ]},
+      {type:"type", id:"u4r3", title:"Find the opposite in the text", ru:"Найдите в тексте слово с противоположным значением.",
+       items:[
+        {q:"the opposite of 'noisy' (paragraph 1)", a:["quiet"]},
+        {q:"the opposite of 'beautiful' (paragraph 2)", a:["ugly"]},
+        {q:"the opposite of 'high' (paragraph 2)", a:["low"]},
+        {q:"the opposite of 'hot' (paragraph 3)", a:["cold"]}
+       ]}
+    ]
+  },
+  grammar:[
+    {type:"choice", id:"u4g1", title:"there is / there are", ru:"Выберите правильный вариант.",
+     items:[
+      {q:"___ a big park near my house.", o:["There's","There are","It's"]},
+      {q:"___ any good restaurants here?", o:["Are there","Is there","There are"]},
+      {q:"___ a swimming pool in the hotel?", o:["Is there","Are there","There is"]},
+      {q:"There ___ any theatres in my town.", o:["aren't","isn't","not"]},
+      {q:"There ___ some nice shops on Main Street.", o:["are","is","be"]},
+      {q:"A: Is there a cinema near here?  B: No, there ___ .", o:["isn't","aren't","not"]},
+      {q:"There ___ a lot of people in the street today.", o:["are","is","has"]}
+     ]},
+    {type:"choice", id:"u4g2", title:"a / an / the / –", ru:"Выберите артикль. «–» = без артикля.",
+     tip:"<b>a / an</b> = one thing, the first time · <b>the</b> = we know which one · <b>–</b> = plural things in general, most cities and countries",
+     items:[
+      {q:"I live in ___ small flat.", o:["a","the","–"]},
+      {q:"It's near ___ Indian restaurant.", o:["an","a","–"]},
+      {q:"___ restaurant is very good. (the restaurant I talked about)", o:["The","A","An"]},
+      {q:"She lives on ___ 5th floor.", o:["the","a","–"]},
+      {q:"I love ___ cats. (all cats)", o:["–","the","a"]},
+      {q:"My friend lives in ___ London.", o:["–","the","a"]},
+      {q:"My cousin lives in ___ USA.", o:["the","–","a"]},
+      {q:"There's ___ old cinema in my street.", o:["an","a","the"]}
+     ]},
+    {type:"build", id:"u4g3", title:"Give directions", ru:"Нажимайте на слова, чтобы составить предложение.",
+     items:[
+      {w:["Go","straight on","for","five minutes"], end:"."},
+      {w:["Turn","right","into","Park Road"], end:"."},
+      {w:["Take","the","second","left"], end:"."},
+      {w:["Excuse me,","where's","the","library"], end:"?"}
+     ]}
+  ],
+  writing:{
+    title:"An email with instructions",
+    steps:[
+      {type:"choice", id:"u4w1", title:"Step 1 · Instructions (imperatives)", ru:"Выберите правильную форму.",
+       tip:"Instructions use the verb without <i>to</i>: <b>Bring</b> a hat. · Negative: <b>Don't</b> + verb: <b>Don't forget</b> your passport.",
+       items:[
+        {q:"___ a hat. It's very hot.", o:["Bring","Brings","Bringing"]},
+        {q:"___ photos inside the museum. It's not allowed.", o:["Don't take","Not take","No take"]},
+        {q:"___ comfortable shoes – we walk a lot.", o:["Wear","Wears","To wear"]},
+        {q:"___ late! The bus leaves at 9.", o:["Don't be","Not be","Be not"]},
+        {q:"___ left at the bank.", o:["Turn","Turns","Turning"]},
+        {q:"___ forget your passport.", o:["Don't","Not","No"]}
+       ]}
+    ],
+    model:"<b>Subject: City tour on Saturday</b>\nHello everyone,\nWelcome to Samarkand! Here is some information about Saturday's tour. The bus leaves from the front of the Grand Hotel at 9 a.m. Please <b>arrive</b> by 8.45. <b>Wear</b> comfortable shoes because we walk a lot, and <b>bring</b> a hat and a bottle of water. <b>Don't take</b> photos inside the mosque. Finally, <b>don't forget</b> to bring some money for lunch.\nSee you on Saturday!\nBest wishes,\nMalika",
+    task:"You are a tour guide in your city. Write an email to a group of tourists about tomorrow's tour.",
+    taskru:"Вы гид в своём городе. Напишите письмо туристам о завтрашней экскурсии.",
+    include:["an opening (Hello everyone, / Dear …)","where and when the tour starts","what to wear","what to bring","one thing NOT to do (Don't …)","a closing (Best wishes, / See you …)"],
+    min:60, max:80, checks:["count","opening","closing","dont"]
+  }
+},
+{
+  id:"u5", n:5, title:"Clothes and shopping", color:"#B23A6E", pages:"Coursebook pages 46–55",
+  topics:"Shops & shopping · Clothes · can / could · Adverbs · A product review",
+  vocab:[
+    {type:"flash", id:"u5v0", title:"Word bank", ru:"Нажмите на слово, чтобы увидеть перевод.",
+     words:[["baker's","булочная"],["butcher's","мясная лавка"],["newsagent's","газетный киоск"],["shopping centre","торговый центр"],["discount","скидка"],["sales","распродажа"],["cash","наличные"],["return","возвращать (товар)"],["spend","тратить"],["changing rooms","примерочные"],["till","касса"],["receipt","чек"],["jacket","куртка, пиджак"],["trousers","брюки"],["skirt","юбка"],["scarf","шарф"],["gloves","перчатки"],["trainers","кроссовки"]]},
+    {type:"choice", id:"u5v1", title:"Shopping words", ru:"Выберите правильное слово.",
+     items:[
+      {q:"I buy bread from the ___ .", o:["baker's","butcher's","newsagent's"]},
+      {q:"I buy meat from the ___ .", o:["butcher's","baker's","newsagent's"]},
+      {q:"I buy newspapers and magazines from the ___ .", o:["newsagent's","butcher's","baker's"]},
+      {q:"I'm a student, so I get a 10% ___ .", o:["discount","receipt","till"]},
+      {q:"These shoes are too small. I want to ___ them to the shop.", o:["return","spend","pay"]},
+      {q:"In January there are big ___ – everything is cheap!", o:["sales","tills","receipts"]},
+      {q:"I don't have a card. Can I pay in ___ ?", o:["cash","receipt","till"]},
+      {q:"You can try clothes on in the ___ .", o:["changing rooms","till","newsagent's"]},
+      {q:"Can I have a ___ , please? (= the paper that shows what you paid)", o:["receipt","discount","sale"]}
+     ]},
+    {type:"choice", id:"u5v2", title:"Where do you wear it?", ru:"Где это носят?",
+     items:[
+      {q:"a hat – on your …", o:["head","feet","hands"]},
+      {q:"gloves – on your …", o:["hands","neck","legs"]},
+      {q:"trainers – on your …", o:["feet","head","hands"]},
+      {q:"a scarf – round your …", o:["neck","feet","legs"]},
+      {q:"jeans – on your …", o:["legs","head","hands"]},
+      {q:"socks – on your …", o:["feet","neck","head"]},
+      {q:"a tie – round your …", o:["neck","feet","hands"]},
+      {q:"glasses – on your …", o:["face","feet","legs"]}
+     ]},
+    {type:"type", id:"u5v3", title:"Adjective → adverb", ru:"Образуйте наречие от прилагательного.",
+     tip:"Most words: + ly (quick → quickly) · -y → -ily (easy → easily) · Irregular: good → well, fast → fast, hard → hard, late → late",
+     items:[
+      {q:"quick → …", a:["quickly"]},
+      {q:"careful → …", a:["carefully"]},
+      {q:"quiet → …", a:["quietly"]},
+      {q:"easy → …", a:["easily"]},
+      {q:"bad → …", a:["badly"]},
+      {q:"dangerous → …", a:["dangerously"]},
+      {q:"good → …", a:["well"]},
+      {q:"fast → …", a:["fast"]}
+     ]}
+  ],
+  reading:{
+    title:"Two shoppers, two worlds",
+    paras:[
+      "Zuhra is 78. When she was young, people couldn't buy things online, of course. 'We went to the {bazaar|базар} for everything,' she says. 'You could talk to the {sellers|продавцы} and you could ask for a discount. I always paid in cash. Credit cards? We didn't have them!' Zuhra still shops at the bazaar every Saturday. 'I can see the food, I can {touch|трогать} it and I can choose the best tomatoes. You can't do that on a phone!'",
+      "Her granddaughter, Madina, is 19. She {hardly ever|почти никогда} goes to the shops. 'I buy almost everything online – clothes, books, even food,' she says. 'It's quick and easy, and there are often sales.' But it isn't always perfect. 'Last month I bought a jacket online and it was too small. I returned it, but it took two weeks!'",
+      "Right now, Madina is sitting next to her grandmother. She is showing her a shopping {app|приложение}. 'Look, Grandma, you can buy tomatoes here!' Zuhra is laughing. 'No, thank you,' she says. 'I'm happy with my bazaar.'"
+    ],
+    ex:[
+      {type:"choice", id:"u5r1", title:"True or false?", ru:"Верно или неверно?", tf:true,
+       items:[
+        {q:"When Zuhra was young, people could ask for a discount at the bazaar.", o:["True","False"]},
+        {q:"Zuhra paid by credit card.", o:["False","True"]},
+        {q:"Zuhra never goes to the bazaar now.", o:["False","True"]},
+        {q:"Madina often goes to the shops.", o:["False","True"]},
+        {q:"Madina's jacket was too big.", o:["False","True"]},
+        {q:"Zuhra wants to use the shopping app.", o:["False","True"]}
+       ]},
+      {type:"choice", id:"u5r2", title:"Answer the questions", ru:"Ответьте на вопросы по тексту.",
+       items:[
+        {q:"Why does Zuhra like the bazaar?", o:["She can see and touch the food.","It's very cheap.","It's open every day."]},
+        {q:"What does Madina buy online?", o:["almost everything","only clothes","only books"]},
+        {q:"What is good about online shopping for Madina?", o:["It's quick and easy.","She can touch things.","She can talk to the sellers."]},
+        {q:"What are Madina and Zuhra doing now?", o:["They're looking at a shopping app.","They're at the bazaar.","They're buying a jacket."]}
+       ]},
+      {type:"type", id:"u5r3", title:"Find the word in the text", ru:"Найдите слово в тексте.",
+       items:[
+        {q:"a market with lots of food sellers (paragraph 1)", a:["bazaar"]},
+        {q:"money in notes and coins (paragraph 1)", a:["cash"]},
+        {q:"times when shops sell things cheaply (paragraph 2)", a:["sales"]},
+        {q:"took something back to the shop (paragraph 2)", a:["returned"]}
+       ]}
+    ]
+  },
+  grammar:[
+    {type:"choice", id:"u5g1", title:"can / can't / could / couldn't", ru:"Выберите правильный вариант.",
+     tip:"<b>can / can't</b> = now · <b>could / couldn't</b> = in the past",
+     items:[
+      {q:"Today you ___ buy almost everything online.", o:["can","could","couldn't"]},
+      {q:"In 1950, people ___ buy things online.", o:["couldn't","can't","could"]},
+      {q:"My grandmother ___ swim when she was young, but she can't now.", o:["could","can","couldn't"]},
+      {q:"A: Can you speak French?  B: No, I ___ .", o:["can't","couldn't","don't"]},
+      {q:"When I was five, I ___ read. I learned at seven.", o:["couldn't","can't","could"]},
+      {q:"Sorry, you ___ take photos in this shop.", o:["can't","couldn't","don't can"]}
+     ]},
+    {type:"choice", id:"u5g2", title:"Present continuous or present simple?", ru:"Сейчас или обычно? Выберите правильную форму.",
+     tip:"Now / at the moment → <b>am / is / are + -ing</b> · Usually / every day → <b>present simple</b>",
+     items:[
+      {q:"Look! Anna ___ a beautiful red dress today.", o:["is wearing","wears","wear"]},
+      {q:"I usually ___ jeans to work.", o:["wear","am wearing","wears"]},
+      {q:"Shh! The baby ___ .", o:["is sleeping","sleeps","sleep"]},
+      {q:"We ___ to the shopping centre every Saturday.", o:["go","goes","going"]},
+      {q:"What ___ you ___ at the moment?", o:["are … doing","do … do","does … do"]},
+      {q:"She ___ coffee. She only drinks tea.", o:["doesn't drink","isn't drinking","don't drink"]}
+     ]},
+    {type:"choice", id:"u5g3", title:"Adjective or adverb?", ru:"Прилагательное или наречие?",
+     items:[
+      {q:"She drives very ___ .", o:["carefully","careful"]},
+      {q:"He's a very ___ worker.", o:["hard","hardly"]},
+      {q:"Please speak ___ . We're in the library.", o:["quietly","quiet"]},
+      {q:"Maria speaks English very ___ .", o:["well","good"]},
+      {q:"This is an ___ test.", o:["easy","easily"]},
+      {q:"I can't run very ___ .", o:["fast","fastly"]}
+     ]}
+  ],
+  writing:{
+    title:"A product review",
+    steps:[
+      {type:"choice", id:"u5w1", title:"Step 1 · Commas in lists", ru:"Какое предложение правильное?",
+       tip:"In a list of three or more things, use commas, and use <b>and</b> before the last thing: <i>It's light, cheap and easy to use.</i>",
+       items:[
+        {q:"Choose the correct sentence.", o:["I bought a hat, a scarf and some gloves.","I bought a hat a scarf, and, some gloves.","I bought, a hat a scarf and some gloves."]},
+        {q:"Choose the correct sentence.", o:["It's light, cheap and easy to use.","It's light cheap, and, easy to use.","It's, light cheap and easy to use."]},
+        {q:"Choose the correct sentence.", o:["I use it at home, at work and on the bus.","I use it at home at work, and, on the bus.","I use it, at home at work and on the bus."]}
+       ]},
+      {type:"choice", id:"u5w2", title:"Step 2 · Good or bad review?", ru:"Это положительный или отрицательный отзыв?", tf:true,
+       items:[
+        {q:"It's great value.", o:["Positive","Negative"]},
+        {q:"I recommend it to everyone.", o:["Positive","Negative"]},
+        {q:"It's too heavy.", o:["Negative","Positive"]},
+        {q:"It's not worth the money.", o:["Negative","Positive"]},
+        {q:"It arrived very quickly.", o:["Positive","Negative"]},
+        {q:"It was two weeks late.", o:["Negative","Positive"]},
+        {q:"It's easy to use.", o:["Positive","Negative"]},
+        {q:"My advice is: don't buy it!", o:["Negative","Positive"]}
+       ]}
+    ],
+    model:"<b>★★★★★  Great headphones!</b>\nI bought these headphones last month and I really like them. They're only $40, but they look expensive. They're <b>light, comfortable and very easy to use</b>. I use them <b>at home, on the bus and at the gym</b>. The sound is great, too. They arrived very quickly – the day after I ordered them. In general, I think they're <b>great value</b>. <b>I recommend them</b> to everyone!",
+    task:"Write a review of something you bought: a phone, a bag, some clothes, a laptop …",
+    taskru:"Напишите отзыв о вещи, которую вы купили.",
+    include:["what it is and the price","how it looks","is it easy to use?","the delivery (quick / late)","your opinion: I (don't) recommend it","one list with commas: …, … and …"],
+    min:60, max:80, checks:["count","commaList","opinion"]
+  }
+},
+{
+  id:"u6", n:6, title:"The past", color:"#3B7A3A", pages:"Coursebook pages 56–65",
+  topics:"was / were · Time expressions · Past simple -ed · Collocations · A story",
+  vocab:[
+    {type:"flash", id:"u6v0", title:"Word bank", ru:"Нажмите на слово, чтобы увидеть перевод.",
+     words:[["was born","родился, родилась"],["successful","успешный"],["give up","сдаваться"],["last night","вчера вечером"],["two years ago","два года назад"],["century","век"],["move house","переезжать"],["receive","получать"],["prepare a meal","готовить еду"],["shout at","кричать на"],["enter a competition","участвовать в конкурсе"],["visit a relative","навестить родственника"],["a bit","немного"],["quite","довольно"],["really","очень, действительно"],["amazing","потрясающий"],["awful","ужасный"],["journey","поездка, путь"]]},
+    {type:"choice", id:"u6v1", title:"in, last or ago?", ru:"Выберите in, last или ago.",
+     tip:"<b>in</b> 2019 / in the 18th century · <b>last</b> night / last week / last Tuesday · two days <b>ago</b> / a long time <b>ago</b>",
+     items:[
+      {q:"I was in London ___ 2019.", o:["in","last","ago"]},
+      {q:"We were at the cinema ___ night.", o:["last","in","ago"]},
+      {q:"My parents were in Bukhara two weeks ___ .", o:["ago","last","in"]},
+      {q:"I was at the dentist ___ Tuesday.", o:["last","in","ago"]},
+      {q:"The first Olympics were about 2,800 years ___ .", o:["ago","last","in"]},
+      {q:"We moved house ___ month.", o:["last","in","ago"]},
+      {q:"___ 1990, there weren't any smartphones.", o:["In","Last","Ago"]}
+     ]},
+    {type:"choice", id:"u6v2", title:"Which word goes with the verb?", ru:"Какое слово подходит к глаголу?",
+     items:[
+      {q:"post …", o:["a letter","a taxi","a meal"]},
+      {q:"enter …", o:["a competition","a relative","a dictionary"]},
+      {q:"move …", o:["house","a meal","a taxi"]},
+      {q:"visit …", o:["a relative","a dictionary","an email"]},
+      {q:"prepare …", o:["a meal","a taxi","a relative"]},
+      {q:"receive …", o:["an email","a race","the beach"]},
+      {q:"call …", o:["a taxi","a meal","a competition"]},
+      {q:"use …", o:["a dictionary","a beach","a race"]}
+     ]},
+    {type:"type", id:"u6v3", title:"Past simple: spelling", ru:"Напишите глагол в прошедшем времени.",
+     tip:"Most verbs: + ed (start → started) · -e: + d (close → closed) · consonant + y → ied (carry → carried) · short verb, vowel + consonant → double it (stop → stopped)",
+     items:[
+      {q:"start → …", a:["started"]},
+      {q:"close → …", a:["closed"]},
+      {q:"carry → …", a:["carried"]},
+      {q:"stop → …", a:["stopped"]},
+      {q:"study → …", a:["studied"]},
+      {q:"live → …", a:["lived"]},
+      {q:"play → …", a:["played"]},
+      {q:"chat → …", a:["chatted"]},
+      {q:"try → …", a:["tried"]},
+      {q:"wait → …", a:["waited"]}
+     ]},
+    {type:"choice", id:"u6v4", title:"How do you say -ed?", ru:"Как произносится окончание -ed?", tf:true,
+     tip:"<b>/ɪd/</b> after t or d (wanted, decided) · <b>/t/</b> after p, k, s, sh, ch (stopped, looked, watched) · <b>/d/</b> after other sounds (played, lived)",
+     items:[
+      {q:"watched", o:["/t/","/d/","/ɪd/"]},
+      {q:"played", o:["/d/","/t/","/ɪd/"]},
+      {q:"wanted", o:["/ɪd/","/t/","/d/"]},
+      {q:"looked", o:["/t/","/d/","/ɪd/"]},
+      {q:"visited", o:["/ɪd/","/t/","/d/"]},
+      {q:"loved", o:["/d/","/t/","/ɪd/"]},
+      {q:"finished", o:["/t/","/d/","/ɪd/"]},
+      {q:"decided", o:["/ɪd/","/t/","/d/"]}
+     ]}
+  ],
+  reading:{
+    title:"They didn't give up",
+    paras:[
+      "<h4>J.K. Rowling</h4>J.K. Rowling was born in England in 1965. In the early 1990s, her life wasn't easy. She was a {single mother|мать-одиночка} and she didn't have much money. She worked on her first book in cafés while her baby daughter slept. When the book was ready, she posted it to {publishers|издательства}, but twelve of them said no! Then a small company in London decided to try. The book was <i>Harry Potter and the Philosopher's Stone</i>, and it was a {huge|огромный} success. Today her books are famous all over the world.",
+      "<h4>Jack Ma</h4>Jack Ma was born in Hangzhou, China, in 1964. He wasn't very good at maths, and he {failed|провалил} his university exam two times. He passed it on his third try, and later he worked as an English teacher. When he was young, he wanted a job at a new fast food restaurant in his city. Twenty-four people tried for the job. Twenty-three people got it – Jack didn't! In 1999, he and some friends started an internet company in his small flat. It was called Alibaba. Today it is one of the biggest companies in the world."
+    ],
+    ex:[
+      {type:"choice", id:"u6r1", title:"True or false?", ru:"Верно или неверно?", tf:true,
+       items:[
+        {q:"J.K. Rowling had a lot of money in the early 1990s.", o:["False","True"]},
+        {q:"She worked on her first book in cafés.", o:["True","False"]},
+        {q:"Twelve publishers wanted her book.", o:["False","True"]},
+        {q:"Jack Ma was very good at maths.", o:["False","True"]},
+        {q:"Jack Ma worked as an English teacher.", o:["True","False"]},
+        {q:"Alibaba started in a big office.", o:["False","True"]}
+       ]},
+      {type:"choice", id:"u6r2", title:"Answer the questions", ru:"Ответьте на вопросы по тексту.",
+       items:[
+        {q:"Where was J.K. Rowling born?", o:["in England","in China","in the USA"]},
+        {q:"How many people got the job at the restaurant?", o:["23","24","1"]},
+        {q:"When did Jack Ma start Alibaba?", o:["in 1999","in 1964","in 1990"]},
+        {q:"What is the main idea of the text?", o:["Don't give up when things are difficult.","Exams are not important.","Writing a book is easy."]}
+       ]},
+      {type:"order", id:"u6r3", title:"Jack Ma's life in order", ru:"Расставьте события по порядку.",
+       items:["He was born in Hangzhou.","He failed his university exam two times.","He passed the exam on his third try.","He worked as an English teacher.","He started Alibaba with his friends."]}
+    ]
+  },
+  grammar:[
+    {type:"choice", id:"u6g1", title:"was / were", ru:"Выберите правильный вариант.",
+     items:[
+      {q:"I ___ at home last night.", o:["was","were","am"]},
+      {q:"My parents ___ in Samarkand last week.", o:["were","was","are"]},
+      {q:"___ you at work yesterday?", o:["Were","Was","Did"]},
+      {q:"The film ___ very good. It was boring.", o:["wasn't","weren't","didn't"]},
+      {q:"A: Was it expensive?  B: No, it ___ .", o:["wasn't","weren't","didn't"]},
+      {q:"There ___ any smartphones in 1990.", o:["weren't","wasn't","didn't"]},
+      {q:"Where ___ you born?", o:["were","was","did"]},
+      {q:"She ___ born in 1995.", o:["was","were","is"]}
+     ]},
+    {type:"choice", id:"u6g2", title:"Past simple: regular verbs", ru:"Выберите правильную форму.",
+     items:[
+      {q:"Yesterday I ___ my grandmother.", o:["visited","visit","visitted"]},
+      {q:"We ___ in Tashkent from 2010 to 2015.", o:["lived","live","livd"]},
+      {q:"He ___ for the bus for 40 minutes!", o:["waited","waits","waitted"]},
+      {q:"She ___ English at university.", o:["studied","studyed","studies"]},
+      {q:"They ___ the shop at 6 p.m. yesterday.", o:["closed","close","closeed"]},
+      {q:"I ___ a big meal for my family last night.", o:["prepared","prepare","preparred"]}
+     ]},
+    {type:"choice", id:"u6g3", title:"a bit, quite, very, really", ru:"Какое предложение правильное?",
+     tip:"a bit → quite → very / really (stronger) · We use <b>a bit</b> only with negative words: a bit cold ✓, a bit lovely ✗",
+     items:[
+      {q:"Choose the correct sentence.", o:["The room was a bit small.","The room was a bit lovely.","The room was bit small."]},
+      {q:"Choose the correct sentence.", o:["The food was really delicious.","The food was a bit delicious.","The food was really deliciously."]},
+      {q:"Choose the correct sentence.", o:["The journey was quite long.","The journey was long quite.","The journey quite was long."]},
+      {q:"Choose the correct sentence.", o:["It was very hot.","It was very much hot.","It very was hot."]}
+     ]}
+  ],
+  writing:{
+    title:"A story about a trip",
+    steps:[
+      {type:"choice", id:"u6w1", title:"Step 1 · Short messages", ru:"В сообщениях мы часто пропускаем слова. Выберите хороший короткий вариант.",
+       tip:"In text messages we often leave out <i>I, it, do, does, is, are</i>: <s>Does</s> anyone know …? · <s>It was</s> so funny!",
+       items:[
+        {q:"Does anyone know a good café near here?", o:["Anyone know a good café near here?","Does anyone know good café?","Know a good café near here?"]},
+        {q:"I really want to learn salsa!", o:["Really want to learn salsa!","I really want learn salsa!","Want to salsa!"]},
+        {q:"It was so funny!", o:["So funny!","It so funny!","Was funny so!"]},
+        {q:"Are you still at work?", o:["You still at work?","Are still at work?","Still you at work?"]}
+       ]},
+      {type:"order", id:"u6w2", title:"Step 2 · Put the story in order", ru:"Расставьте предложения рассказа по порядку.",
+       items:["Last summer I visited Khiva with my sister.","The journey was quite long – eight hours by train.","When we arrived, the weather was really hot.","We walked around the old city and visited two museums.","In the evening, we watched the sunset from the city wall.","It was a fantastic trip!"]}
+    ],
+    model:"Last summer I <b>visited</b> Khiva with my sister. The journey <b>was quite long</b> – eight hours by train – but we <b>played</b> cards and <b>talked</b> a lot. When we <b>arrived</b>, the weather <b>was really hot</b>. We <b>stayed</b> in a small hotel in the old city. It <b>was a bit expensive</b>, but very beautiful. We <b>walked</b> around the old streets, <b>visited</b> two museums and <b>tried</b> the local food. In the evening, we <b>watched</b> the sunset from the city wall. It <b>was</b> a fantastic trip!",
+    task:"Write a story about a place you visited or an event you went to.",
+    taskru:"Напишите рассказ о месте, где вы были, или о событии.",
+    include:["When was it?","Where was it?","Who were you with?","How was the weather?","What did you do there?","How was it? (a bit / quite / very / really …)"],
+    min:60, max:80, checks:["count","wasWere","edVerbs","degree"]
+  }
 }
+
 ];
 
 /* =========================================================
@@ -547,6 +945,7 @@ function renderFlash(ex){
   c.append(g);return c;
 }
 
+const FIXED=["True","False","Formal","Informal","Positive","Negative","/t/","/d/","/ɪd/"];
 function renderChoice(ex){
   const c=cardShell(ex,true); let firstTry=0,answered=0; const n=ex.items.length;
   ex.items.forEach((it,i)=>{
@@ -554,7 +953,7 @@ function renderChoice(ex){
     if(it.clock)row.innerHTML=clockSVG(it.clock[0],it.clock[1]);
     row.append(el("div",{class:"q"},`<span class="num">${i+1}</span>${it.q.replace("___","<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>")}`));
     const opts=el("div",{class:"opts"}); let wrong=false;
-    const order=ex.tf?it.o.slice().sort((a,b)=>a==="True"||a==="Formal"?-1:1):shuffle(it.o);
+    const order=ex.tf?it.o.slice().sort((a,b)=>FIXED.indexOf(a)-FIXED.indexOf(b)):shuffle(it.o);
     order.forEach(o=>{
       const b=el("button",{class:"opt"},o);
       b.onclick=()=>{
@@ -711,7 +1110,13 @@ const CHECKS={
   because:t=>({label:"uses because",ok:/\bbecause\b/i.test(t)}),
   opening:t=>({label:"has an opening (Dear … / Hi … / Hello …)",ok:/^\s*(dear|hi|hello)\b/i.test(t)}),
   closing:t=>({label:"has a closing (Yours sincerely / Best wishes / Regards / All the best / Love)",ok:/(yours sincerely|yours faithfully|best wishes|regards|all the best|love,|see you)/i.test(t)}),
-  question:t=>({label:"has a question or a request (?)",ok:/\?/.test(t)})
+  question:t=>({label:"has a question or a request (?)",ok:/\?/.test(t)}),
+  dont:t=>({label:"has a negative instruction (Don't …)",ok:/\bdon['’]?t\b/i.test(t)}),
+  commaList:t=>({label:"has a list with commas (…, … and …)",ok:/\w+, [^.!?]*\band\b/i.test(t)}),
+  opinion:t=>({label:"gives your opinion (recommend / great value / not worth …)",ok:/(recommend|value|worth|don['’]?t buy)/i.test(t)}),
+  wasWere:t=>({label:"uses was / were",ok:/\b(was|were)\b/i.test(t)}),
+  edVerbs:t=>({label:"uses past simple -ed verbs (at least 3)",ok:(t.match(/\b[a-z]{2,}ed\b/gi)||[]).length>=3}),
+  degree:t=>({label:"uses a bit / quite / very / really",ok:/\b(a bit|quite|very|really)\b/i.test(t)})
 };
 function wc(t){const m=t.trim().match(/[A-Za-zА-Яа-яЁё0-9'’-]+/g);return m?m.length:0;}
 
